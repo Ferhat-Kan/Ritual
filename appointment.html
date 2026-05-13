@@ -96,8 +96,8 @@
     <section class="page_header d-flex align-items-center">
         <div class="container">
             <div class="section_heading text-center mb-40 wow fadeInUp" data-wow-delay="300ms">
-                <h3>Trendy Salon &amp; Spa</h3>
-                <h2>Make Appointment</h2>
+                <h3>Riül Kappers</h3>
+                <h2>Afspraak Maken</h2>
                 <div class="heading-line"></div>
             </div>
         </div>
@@ -105,37 +105,37 @@
     <section class="service_section bg-grey padding">
         <div class="container">
             <div class="section_heading text-center mb-40 wow fadeInUp" data-wow-delay="300ms">
-                <h3>Trendy Salon &amp; Spa</h3>
-                <h2>Our Services</h2>
+                <h3>Riül Kappers</h3>
+                <h2>Onze Diensten</h2>
                 <div class="heading-line"></div>
             </div>
             <div class="row">
                 <div class="col-lg-3 col-md-6 sm-padding wow fadeInUp" data-wow-delay="200ms">
                     <div class="service_box">
                         <i class="bs bs-scissors-1"></i>
-                        <h3>Haircut Styles</h3>
-                        <p>Barber is a person whose occupation is mainly to cut dress style.</p>
+                        <h3>Haar Knippen</h3>
+                        <p>Professionele haarstijlen voor elke gelegenheid.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 sm-padding wow fadeInUp" data-wow-delay="300ms">
                     <div class="service_box">
                         <i class="bs bs-razor-2"></i>
-                        <h3>Beard Triming</h3>
-                        <p>Barber is a person whose occupation is mainly to cut dress style.</p>
+                        <h3>Baard Trimmen</h3>
+                        <p>Precies baard onderhoud voor een nette look.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 sm-padding wow fadeInUp" data-wow-delay="400ms">
                     <div class="service_box">
                         <i class="bs bs-brush"></i>
-                        <h3>Smooth Shave</h3>
-                        <p>Barber is a person whose occupation is mainly to cut dress style.</p>
+                        <h3>Glad Scheren</h3>
+                        <p>Klassieke scheerbeurt met warme handdoeken.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 sm-padding wow fadeInUp" data-wow-delay="500ms">
                     <div class="service_box">
                         <i class="bs bs-hairbrush-1"></i>
-                        <h3>Face Masking</h3>
-                        <p>Barber is a person whose occupation is mainly to cut dress style.</p>
+                        <h3>Gezichtsbehandeling</h3>
+                        <p>Verzorgende gezichtsmaskers en behandelingen.</p>
                     </div>
                 </div>
             </div>
@@ -147,56 +147,53 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6 offset-md-6">
-                    <form action="https://html.dynamiclayers.net/dl/barbershop/appointment.php" method="post"
-                        id="appointment_form" class="form-horizontal appointment_form">
+                    <form id="appointment_form" class="form-horizontal appointment_form">
                         <div class="book_content">
-                            <h2>Make an appointment</h2>
-                            <p>Barber is a person whose occupation is mainly to cut dress groom <br>style and shave
-                                men's and boys hair.</p>
+                            <h2>Maak een afspraak</h2>
+                            <p>Een kapper is een persoon wiens beroep hoofdzakelijk bestaat uit het knippen,<br> kleden en scheren van het haar van mannen en jongens.</p>
                         </div>
                         <div class="form-group row">
                             <div class="col-md-6 padding-10">
-                                <input type="text" id="app_name" name="app_name" class="form-control" placeholder="Name"
+                                <input type="text" id="app_name" name="app_name" class="form-control" placeholder="Naam"
                                     required>
                             </div>
                             <div class="col-md-6 padding-10">
                                 <input type="email" id="app_email" name="app_email" class="form-control"
-                                    placeholder="Your Email" required>
+                                    placeholder="Uw Email" required>
                             </div>
                         </div>
                         <div class="form-group row">
                             <div class="col-md-6 padding-10">
-                                <input type="text" id="app_phone" name="app_phone" class="form-control"
-                                    placeholder="Your Phone No" required>
+                                <input type="tel" id="app_phone" name="app_phone" class="form-control"
+                                    placeholder="Uw Telefoonnummer" required>
                             </div>
                             <div class="col-md-6 padding-10">
-                                <input type="text" id="app_free_time" name="app_free_time" class="form-control"
-                                    placeholder="Your Free Time" required>
+                                <input type="datetime-local" id="app_datetime" name="app_datetime" class="form-control"
+                                    required>
                             </div>
                         </div>
                         <div class="form-group row">
                             <div class="col-md-6 padding-10">
-                                <select class="form-control" id="app_services" name="app_services">
-                                    <option>Services</option>
-                                    <option>Hair Styling</option>
-                                    <option>Shaving</option>
-                                    <option>Face Mask</option>
-                                    <option>Hair Wash</option>
-                                    <option>Beard Triming</option>
+                                <select class="form-control" id="app_services" name="app_services" required>
+                                    <option value="">Kies Dienst</option>
+                                    <option value="Haar Knippen">Haar Knippen</option>
+                                    <option value="Baard Trimmen">Baard Trimmen</option>
+                                    <option value="Glad Scheren">Glad Scheren</option>
+                                    <option value="Gezichtsbehandeling">Gezichtsbehandeling</option>
                                 </select>
                             </div>
                             <div class="col-md-6 padding-10">
-                                <select class="form-control" id="app_barbers" name="app_barbers">
-                                    <option>Choose Barbers</option>
-                                    <option>Michel Brown</option>
-                                    <option>Jonathan Smith</option>
-                                    <option>Jack Tosan</option>
-                                    <option>Martin Lane</option>
+                                <select class="form-control" id="app_barbers" name="app_barbers" required>
+                                    <option value="">Kies Kapper</option>
+                                    <option value="Riül">Riül</option>
                                 </select>
                             </div>
                         </div>
-                        <button id="app_submit" class="default_btn" type="submit">Make Appointment</button>
-                        <div id="msg-status" class="alert" role="alert"></div>
+                        <div class="form-group">
+                            <textarea id="app_notes" name="app_notes" class="form-control" rows="3" placeholder="Opmerkingen (optioneel)"></textarea>
+                        </div>
+                        <button id="app_submit" class="default_btn" type="submit">Afspraak Maken</button>
+                        <div id="msg-status" class="alert" role="alert" style="display: none;"></div>
                     </form>
                 </div>
             </div>
